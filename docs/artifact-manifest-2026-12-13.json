@@ -1,0 +1,30 @@
+{
+  "schema": "nous.energy.artifact-catalog.v1",
+  "as_of": "2026-12-13 America/Detroit",
+  "repository": "nousentllc/UEVF-MRV-Demand-Integration-Module-TP-004",
+  "default_branch_commit_before_reconciliation": "047a611dd86c0979bc2a8bd9a6da031e261114fe",
+  "scope": "PDF, TeX, DOC/DOCX and bibliography inventory; explicitly named branch variants. Not a whole-repository mirror or proof replay.",
+  "main_artifacts": [
+    {
+      "path": "Integration of Demand Projection Framework into UEVF Marginal Valuation.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a8126578d8d5c486a1cc655b40cb8ab9246a693",
+      "size": 108664,
+      "url": "https://api.github.com/repos/nousentllc/UEVF-MRV-Demand-Integration-Module-TP-004/git/blobs/6a8126578d8d5c486a1cc655b40cb8ab9246a693",
+      "ref": "047a611dd86c0979bc2a8bd9a6da031e261114fe",
+      "branch": "main"
+    }
+  ],
+  "additional_unique_branch_artifacts": [],
+  "new_preserved_artifacts": [],
+  "compilation_gaps": [
+    {
+      "source_path": "Integration of Demand Projection Framework into UEVF Marginal Valuation.tex",
+      "status": "not_rebuilt",
+      "reason": "! LaTeX Error: File `algorithm2e.sty' not found.",
+      "exit_code": 12
+    }
+  ],
+  "historical_rule": "Preservation is not endorsement or supersession. Private drafts retain their original privacy."
+}
